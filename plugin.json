@@ -1,0 +1,31 @@
+{
+  "api": 1,
+  "id": "mardo.boolean-sat-horn-2sat",
+  "name": "Boolean Logic Studio",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "description": "Solve formulas and DIMACS CNF, count models, follow contradictory implications and minimize logic with Gray-coded Karnaugh maps offline.",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": [
+    "*.md",
+    "*.markdown",
+    "*.mdown",
+    "*.mdx"
+  ],
+  "permissions": [],
+  "commands": [
+    {
+      "id": "logic.solve",
+      "title": "Boolean Logic · Solve and minimize"
+    },
+    {
+      "id": "logic.count",
+      "title": "Boolean Logic · Count models"
+    },
+    {
+      "id": "logic.graph",
+      "title": "Boolean Logic · Show implications"
+    }
+  ]
+}
